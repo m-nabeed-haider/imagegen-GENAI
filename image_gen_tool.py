@@ -28,7 +28,7 @@ from langchain.tools import BaseTool
 # Set this in your main project's .env or environment
 IMAGE_SERVICE_URL = os.getenv(
     "IMAGE_SERVICE_URL",
-    "https://your-app.onrender.com",   # ← replace with your Render URL
+    "https://imagegen-genai.onrender.com",
 )
 
 # Must be long — cold starts can take 60-90 s (Render wakeup + HF model load)

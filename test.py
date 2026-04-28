@@ -2,7 +2,7 @@ import httpx
 import base64
 
 response = httpx.post(
-    "http://localhost:8000/generate",
+    "https://imagegen-genai.onrender.com/generate",
     json={"prompt": "a mountain lake at sunrise"},
     timeout=120.0
 )
